@@ -1,0 +1,7 @@
+1- coception et implémentation de nouvelles fonctionnalités selon les spécification définie
+
+2- coorection des bugs et optimisation du code pour ameliorer ses perfermances .
+
+3- realisation des tests unitaires et mise a jour de la documentation technique .
+ 4- participation aux réunions techniques et aux revus de code avec l'équipe
+-5 intégration et déploiement de l'application dans l'environnement de test ou de production 
